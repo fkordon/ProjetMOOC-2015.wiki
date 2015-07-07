@@ -3,11 +3,28 @@
 Nous allons utiliser le WIKI de ce projet «factice» pour communiquer pendant le projet pour tout ce qui concerne les questions globales que
 vous vous poserez entre vous. cela constituera la base de la communication entre le client (moi) et les équipes de développement (vous).
 
+# Sur les aspects méthodologiques
+
+Ce sujet est l'objet de plusieurs questions intéressantes
+
+### Question 1 (Lunack)
+
+Quelles sont les bonnes pratiques permettant de limiter les conflits dans le versionning de fichiers comme dans StoryBoard?
+
+_Pour ce qui est de ma pratique personnelle (j'utilise des gestionnaires de version depuis plus de 20 ans;-), il y a quelques règles
+qui permettent de limiter les conflits que je vous livre telles que :_
+
+1. _faire des "commits" souvent et d'une granularité telle que vous avez modifié quelque chose de simple mais en laissant l'application
+dans un état cohérent (elle compile et ce que vous avez rajouté fonctionne raisonnablement_
+2. _essayer de limiter les interventions de chacun sur un même fichier par une division harmonieuse des fichiers sources_
+3. _éviter de déposer des fichiers binaires ou intermédiaires (style un "objet") (surtout produits par un compilateur) car ils seront
+systématiquement modifiés et cela va vous pourrir la vie._
+
 # Sur les services web associés à l'application iOS
 
-Ce sujet semble vous préoccuper (vous avez raison ;-). Je note plusieurs quesions:
+Ce sujet semble vous préoccuper (vous avez raison ;-). Je note plusieurs questions
 
-## Question 1 (Lunack)
+### Question 1 (Lunack)
 
 Est-ce aux équipes d'écrire des API webservices avec la liste des MOOC ou existe-t-il déjà une base (JSON ou XML) qui référence les MOOCS ?
 
