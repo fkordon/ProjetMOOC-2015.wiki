@@ -32,7 +32,7 @@ Est-ce aux équipes d'écrire des API webservices avec la liste des MOOC ou exis
 
 _Je sais qu'il existe des "agrégateurs" qui donne des listes de MOOC au format HTML (par exemple MOOCLab) mais j'ai peur qu'ils n'offrent
 pas d'API utilisable pour vous. Je pense que sur ce coup là, il faudra chercher. Au pire, vous pouvez avoir un programme indépendant que vous
-lancez de temps en temps qui va lire les pages présentant les MOOC de tel ou tel endroit (par exemple, FUN) et construit une telle base._
+[sss](http://www.lip6.fr) qui va lire les pages présentant les MOOC de tel ou tel endroit (par exemple, FUN) et construit une telle base._
 
 
 
