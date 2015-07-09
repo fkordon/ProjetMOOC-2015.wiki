@@ -3,6 +3,8 @@
 Nous allons utiliser le WIKI de ce projet «factice» pour communiquer pendant le projet pour tout ce qui concerne les questions globales que
 vous vous poserez entre vous. cela constituera la base de la communication entre le client (moi) et les équipes de développement (vous).
 
+Mise à jour le 9/7/2015 à 08:00.
+
 # Sur les aspects méthodologiques
 
 Ce sujet est l'objet de plusieurs questions intéressantes
@@ -75,6 +77,10 @@ _Là, Ancil a eu la gentillesse de donner des éléments de réponses ;-) que je
 
 _Vous pouvez bien sûr enrichir cette liste de ressources. Sur l'implémentation du serveur et le langage de programmation à adopter, c'est à
 vous de faire le choix en fonction des contraintes d'utilisation du compte qui vous est offert pendant le projet._
+
+_J'avais oublié le liens de Lunack sur le sujet_
+
+* [Slim, a micro framework for PHP](http://www.slimframework.com)
 
 # Questions au client
 
