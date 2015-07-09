@@ -1,7 +1,7 @@
 # Bienvenue!!!
 
 Nous allons utiliser le WIKI de ce projet «factice» pour communiquer pendant le projet pour tout ce qui concerne les questions globales que
-vous vous poserez entre vous. cela constituera la base de la communication entre le client (moi) et les équipes de développement (vous).
+vous vous poserez entre vous. Cela constituera la base de la communication entre le client (moi) et les équipes de développement (vous).
 
 Mise à jour le 9/7/2015 à 08:00.
 
@@ -59,7 +59,7 @@ très tôt (l'ingénieur prend des vacances ;-) et qu'il les valide.
 _**IMPORTANT**: pour ce qui est de la connexion, vous aurez des comptes accessibles sur clef ssh seulement. Il faudra me fournir vos clefs
 publiques pour qu'elles soient installées sur le compte en question (il y en aura un par équipe)_
 
-_NDA : je ferais contrôler ce que je dis par l'ingénieur système bien sûr). Je signalerai quand ce contrôle aura été fait._
+_NDA : je ferai contrôler ce que je dis par l'ingénieur système bien sûr). Je signalerai quand ce contrôle aura été fait._
 
 ### Question 3 (Ancil)
 
@@ -69,7 +69,7 @@ Appcelerator, etc)? ?
 _Je vous suggère (comme dans la vraie vie) d'éviter de "réinventer la roue"... Donc "tous les coups sont permis" (sauf le vol de code
 bien sur ou la violation d'une licence d'utilisation de code open source bien sûr)._
 
-_Là, Ancil a eu la gentillesse de donner des éléments de réponses ;-) que je vous soumet. Il signale les liens suivants:_
+_Là, Ancil a eu la gentillesse de donner des éléments de réponses ;-) que je vous soumets. Il signale les liens suivants:_
 
 * [How to Create an App like Instagram with WebSerive Backend Part 1](http://www.raywenderlich.com/13511/how-to-create-an-app-like-instagram-with-a-web-service-backend-part-12)
 * [How to Create an App like Instagram with WebSerive Backend Part 2](http://www.raywenderlich.com/13541/how-to-create-an-app-like-instagram-with-a-web-service-backend-part-22)
