@@ -82,6 +82,18 @@ _J'avais oublié le liens de Lunack sur le sujet_
 
 * [Slim, a micro framework for PHP](http://www.slimframework.com)
 
+### Élément 1 - sur l'accès aux référentiel git (ce n'est pas une question, je vous le livre "gratuitement" ;-)
+
+_J'ai établi les dépôts git pour sur l'un de nos serveurs et vous pouvez y accéder sans soucis dès que vous m'aurez transmis votre clef
+publique (zippée si possible). Pour cela, vous devez taper la commande suivante_ git clone fkordon@forge.lip6.fr:equipe<couleur>.git _.
+Cela fonctionnera dès que la elcf sera correctement configurée._
+
+### Élément 2 - organisation du référentuel git (ce n'est pas une question, je vous le livre "gratuitement" ;-)
+
+_Au cas où dans la joie d'accéder au serveur git vous n'y auriez pas pensé ;-), je vous conseille **vivement** d'organiser votre
+référentiel en plusieurs sous-répertoires pour les différentes parties du projet: serveur web, projet iOS, éventuellement des projets
+tests... Amusez-vous bien ;-)._
+
 # Questions au client
 
 ### Question 1 (Tibimac et ArthurRolland)
