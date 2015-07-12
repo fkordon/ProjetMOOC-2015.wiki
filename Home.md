@@ -85,7 +85,7 @@ _J'avais oublié le liens de Lunack sur le sujet_
 ### Élément 1 - sur l'accès aux référentiel git (ce n'est pas une question, je vous le livre "gratuitement" ;-)
 
 _J'ai établi les dépôts git pour sur l'un de nos serveurs et vous pouvez y accéder sans soucis dès que vous m'aurez transmis votre clef
-publique (zippée si possible). Pour cela, vous devez taper la commande suivante_ git clone fkordon@forge.lip6.fr:equipe<couleur>.git _.
+publique (zippée si possible). Pour cela, vous devez taper la commande suivante_ git clone fkordon@forge.lip6.fr:equipe(couleur).git _.
 Cela fonctionnera dès que la elcf sera correctement configurée._
 
 ### Élément 2 - organisation du référentiel git (ce n'est pas une question, je vous le livre "gratuitement" ;-)
