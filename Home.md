@@ -88,7 +88,7 @@ _J'ai établi les dépôts git pour sur l'un de nos serveurs et vous pouvez y ac
 publique (zippée si possible). Pour cela, vous devez taper la commande suivante_ git clone fkordon@forge.lip6.fr:equipe<couleur>.git _.
 Cela fonctionnera dès que la elcf sera correctement configurée._
 
-### Élément 2 - organisation du référentuel git (ce n'est pas une question, je vous le livre "gratuitement" ;-)
+### Élément 2 - organisation du référentiel git (ce n'est pas une question, je vous le livre "gratuitement" ;-)
 
 _Au cas où dans la joie d'accéder au serveur git vous n'y auriez pas pensé ;-), je vous conseille **vivement** d'organiser votre
 référentiel en plusieurs sous-répertoires pour les différentes parties du projet: serveur web, projet iOS, éventuellement des projets
